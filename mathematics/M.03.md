@@ -9,12 +9,12 @@ Printed values from the research basket, 2026-12-14. Label: documented as printe
 | Source | Limit | Period (cents) | Generator (cents) | Basket ID |
 |---|---|---|---|---|
 | [Erlich, Middle Path](https://sethares.engr.wisc.edu/paperspdf/Erlich-MiddlePath.pdf), Table 2, p. 177 (TOP) | not yet recorded | 1200.63 | 116.72 | XB-20261214-01 |
-| [Keenan, guitar paper](https://dkeenan.com/Music/MicroGuitar.pdf), Table 1 | 7 | not stated | 116.59 | XB-20261214-03 |
-| Keenan, Table 1 | 9 | not stated | 116.72 | XB-20261214-03 |
-| Keenan, Table 1 | 11 | not stated | 116.72 | XB-20261214-03 |
-| Keenan, Table 1 | 13 | not stated | 116.76 | XB-20261214-03 |
+| [Keenan, guitar paper](https://dkeenan.com/Music/MicroGuitar.pdf), Table 1 | 7 | 1200 (pure octave) | 116.59 | XB-20261214-03 |
+| Keenan, Table 1 | 9 | 1200 (pure octave) | 116.72 | XB-20261214-03 |
+| Keenan, Table 1 | 11 | 1200 (pure octave) | 116.72 | XB-20261214-03 |
+| Keenan, Table 1 | 13 | 1200 (pure octave) | 116.76 | XB-20261214-03 |
 
-Keenan represents each of these as 7 steps of 72-equal. The 9- and 11-limit value matches the Middle Path TOP generator as printed.
+Keenan gives each period as one pure octave (the paper does not consider tempering the octave) and represents each generator as 7 steps of 72-equal. The 9- and 11-limit value matches the Middle Path TOP generator as printed.
 
 ## Research and implementation
 
