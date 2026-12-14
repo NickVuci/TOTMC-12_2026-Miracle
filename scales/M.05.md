@@ -2,7 +2,7 @@
 
 Status: in progress
 
-[Blackjack 21 vs. 19](blackjack-19/README.md) records a first constrained enumeration and a matched audio comparison. The broader subset search remains open.
+[Blackjack 21 vs. 19](../research/blackjack-19/README.md) records a first constrained enumeration and a matched audio comparison. The broader subset search remains open.
 
 ## Research and implementation
 

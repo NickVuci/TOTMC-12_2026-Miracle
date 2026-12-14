@@ -1,4 +1,10 @@
-# Blackjack: one chord, two ways
+# Blackjack: from 21 notes to 19
+
+**Areas:** history, scale theory, harmony, and listening practice.
+
+**Research question:** If we cut two notes from the historical Blackjack rotation, which cut preserves the most harmonic-seventh roots, and how can we revoice a chord we lose?
+
+## Listening comparison
 
 [Listen to the eight-second A/B (MP3)](Blackjack-21-vs-19.mp3) · [Lossless WAV](Blackjack-A-B.wav)
 
