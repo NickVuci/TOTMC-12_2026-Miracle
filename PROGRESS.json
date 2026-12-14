@@ -1,0 +1,103 @@
+{
+  "project": "TOTMC-12_2026-Miracle",
+  "updated": "2026-12-14",
+  "current_phase": "M.01",
+  "phases": [
+    {
+      "id": "M.01",
+      "title": "History and primary sources",
+      "status": "planned",
+      "path": "history/M.01.md"
+    },
+    {
+      "id": "M.02",
+      "title": "Mathematical reconstruction",
+      "status": "planned",
+      "path": "mathematics/M.02.md"
+    },
+    {
+      "id": "M.03",
+      "title": "Tuning optimization",
+      "status": "planned",
+      "path": "mathematics/M.03.md"
+    },
+    {
+      "id": "M.04",
+      "title": "MOS scale theory",
+      "status": "planned",
+      "path": "scales/M.04.md"
+    },
+    {
+      "id": "M.05",
+      "title": "Non-MOS scale discovery",
+      "status": "planned",
+      "path": "scales/M.05.md"
+    },
+    {
+      "id": "M.06",
+      "title": "Harmonic vocabulary",
+      "status": "planned",
+      "path": "harmony/M.06.md"
+    },
+    {
+      "id": "M.07",
+      "title": "Voice leading and transformations",
+      "status": "planned",
+      "path": "harmony/M.07.md"
+    },
+    {
+      "id": "M.08",
+      "title": "Miracle tonality",
+      "status": "planned",
+      "path": "harmony/M.08.md"
+    },
+    {
+      "id": "M.09",
+      "title": "Repertoire analysis",
+      "status": "planned",
+      "path": "repertoire/M.09.md"
+    },
+    {
+      "id": "M.10",
+      "title": "Ear-training curriculum",
+      "status": "planned",
+      "path": "practice/M.10.md"
+    },
+    {
+      "id": "M.11",
+      "title": "Instrumental performance",
+      "status": "planned",
+      "path": "practice/M.11.md"
+    },
+    {
+      "id": "M.12",
+      "title": "Compositional études",
+      "status": "planned",
+      "path": "etudes/M.12.md"
+    },
+    {
+      "id": "M.13",
+      "title": "Anatomy of a Miracle",
+      "status": "planned",
+      "path": "composition/M.13.md"
+    },
+    {
+      "id": "M.14",
+      "title": "Interactive laboratory",
+      "status": "planned",
+      "path": "laboratory/M.14.md"
+    },
+    {
+      "id": "M.15",
+      "title": "XA community collaboration",
+      "status": "planned",
+      "path": "community/M.15.md"
+    },
+    {
+      "id": "M.16",
+      "title": "Bulletin and publication",
+      "status": "planned",
+      "path": "publication/M.16.md"
+    }
+  ]
+}
