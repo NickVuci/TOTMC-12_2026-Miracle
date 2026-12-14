@@ -1,6 +1,8 @@
 # M.05 — Non-MOS scale discovery
 
-Status: planned
+Status: in progress
+
+[Blackjack 21 vs. 19](blackjack-19/README.md) records a first constrained enumeration and a matched audio comparison. The broader subset search remains open.
 
 ## Research and implementation
 

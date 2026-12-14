@@ -11,6 +11,7 @@ A research-to-composition study of Miracle temperament: history, mathematics, sc
 - [Source register](sources/README.md)
 - [M.01 — Historical reconstruction](history/M.01.md)
 - [Research standards](RESEARCH_STANDARDS.md)
+- [Blackjack: 21 vs. 19 notes, listening example and Scala files](scales/blackjack-19/README.md)
 
 ## Release strategy
 
