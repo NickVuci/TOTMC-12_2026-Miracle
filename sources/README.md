@@ -17,7 +17,19 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S11 | [Keenan posts Erlich’s Blackjack scale, May 10, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22370.html#22432) | Archived primary correspondence; [Scala listing](https://scalelibrary.org/scales/mailing-lists/blackjack/) checked |
 | S12 | [Pehrson and Erlich on Blackjack, May 22, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_23187.html#23567) | Archived primary correspondence; 21-note choice and suggested harmonic seventh verified |
 | S13 | [Pehrson, BLACKJACK, May 25, 2002 performance](https://johnnyreinhard.bandcamp.com/track/blackjack-by-joseph-pehrson-in-72edo-played-by-chris-washburne-trombone) | Recording credits verified; link only, all rights reserved |
+| S14 | [Erlich and Pehrson on Blackjack, Tuning List, June 8, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_24536.html) (msgs 24566, 24597) | Archived primary correspondence; Pehrson writing in Blackjack verified (XB-20261214-05) |
+| S15 | [Pehrson, piano and Blackjack electronics, MakeMicroMusic, Feb 28, 2006](https://yahootuninggroupsultimatebackup.github.io/makemicromusic/topicId_12370.html) (msg 12370) | Archived primary correspondence; unnamed work in progress verified (XB-20261214-05) |
+| S16 | ["Commas", Mills list, June 4, 1996](https://robertinventor.com/mills_txt/_3000_onwards/msg____3002.txt) | Content verified; sender shown only as PAULE; Erlich authorship is a hypothesis (XB-20261214-06) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
 For each source record author, title, edition/date, URL, retrieval date, page/section, claim, source type and rights status. Do not redistribute copyrighted PDFs or recordings without permission.
+
+## Reading notes, 2026-12-14
+
+Added from the research basket. The status column above is unchanged; these notes record what has since been read.
+
+- **S03** (XB-20261214-02): the retrospective is paginated 5 to 15, ends "Reprinted from Xenharmonikôn, An Informal Journal of Microtonal Music, Number 18, 2006", and carries "© 2003 by George D. Secor" on p. 5. The 2003 date is unresolved.
+- **S05** (XB-20261214-01): edition is Xenharmonikôn 18 (Summer 2006), starting p. 159; PDF dated 8/27/04, updated 12/28/15. Table 2 (p. 177) TOP Miracle: period 1200.63 c, generator 116.72 c. Note iii (p. 178) on Pehrson; note xii (p. 179) on Secor's article in the same issue. Read from a stored copy retrieved 2026-12-02.
+- **S06** (XB-20261214-03): title "Optimising JI guitar designs using linear microtemperaments", written 16-Nov-2003, last updated 16-May-2005. No page numbers; cite by section. Table 1 Miracle generators 116.59 c (7-limit), 116.72 c (9 and 11), 116.76 c (13), each as 7/72. Appendix on a Blackjack guitar.
+- **S08** (XB-20261214-04): episode 031, released Feb 26, 2020. Show notes link the Middle Path and the 1996 "Commas" post (S16). Music credits include Pehrson's "Blacklight" and "BlackandJill". Not yet heard; no timestamps.
