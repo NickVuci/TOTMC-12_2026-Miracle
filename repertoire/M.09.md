@@ -22,6 +22,11 @@ These are leads, not verified catalogue entries. Tunings, dates and recordings r
 - **Other Miracle music on the wiki** (XB-20261215-03; secondary, unchecked). Gene Ward Smith, *Rachmaninoff Plays Blackjack* (archived 2010, Blackjack in 175edo). Herman Miller, *Realm of Possibility* (2021, Miracle[31], 116.72-cent generator, 1200.53-cent octave). Francium, *Neptune Dathomirian* (2026, Miracle[31] in 113edo).
 - **First published score: *Black and Jill*** (XB-20261215-04; documented as a retail listing). [Sheet Music Plus](https://www.sheetmusicplus.com/en/product/blackand-jill-22689119.html) (S19) lists "Blackand Jill" by Joseph Pehrson for "Soprano & Recored Sound" (sic), Seesaw Music Corp #50600520, which "Includes CD recording of Electonic Sounds" (sic). The listing gives no year, duration or tuning. Not purchased or inspected.
 
+## Catalogue leads from the research basket, 2026-12-15 (second round)
+
+- **The 31-of-72 scale was a "source set" for proposals made for Pehrson** (XB-20261215-05; documented). Erlich, April 30, 2001 ([S20](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_21894.html)). This places Blackjack's origin in a search for material for Pehrson, a month before the May 22 exchange (S12).
+- **SoundClick upload order** (XB-20261215-10; subjective observation). The SoundClick IDs on the [wiki's](https://en.xen.wiki/w/Miracle) links rise in this order: *Blackjack*, *Blacklight*, *Black and Jill* (soprano), *Inner Voices*, *microproj*, *Transpian*, *Black and Jill* (udderbot). If IDs rise with upload time, *Transpian* (wiki: 2006) went up after *microproj* (wiki: 2007). Upload order is not composition order, so the dates stay unresolved.
+
 ## Research and implementation
 
 Build verified catalogue of Miracle music; listen and analyze tuning, scales, harmony, melody, rhythm, form and timbre. Clearly identify unavailable scores and uncertain observations.

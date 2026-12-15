@@ -144,6 +144,36 @@
         "S19"
       ],
       "note": "Leads and documented findings added; no phase marked complete."
+    },
+    {
+      "date": "2026-12-15",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261215-05",
+        "XB-20261215-06",
+        "XB-20261215-07",
+        "XB-20261215-08",
+        "XB-20261215-09",
+        "XB-20261215-10"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.04",
+        "M.09",
+        "M.11",
+        "M.16"
+      ],
+      "sources_added": [
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27"
+      ],
+      "note": "Second research round. Leads and documented findings added; no phase marked complete."
     }
   ]
 }
