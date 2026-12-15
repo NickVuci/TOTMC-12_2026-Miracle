@@ -47,6 +47,7 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S41 | [Mills list topic, August 13, 1996](https://yahootuninggroupsultimatebackup.github.io/mills-tuning-list/topicId_741.html) | Archived primary correspondence; "-Paul E." signature from the PAULE address verified (XB-20261215-24) |
 | S42 | [Monzo, Tonalsoft Encyclopedia, "StudLoco"](http://www.tonalsoft.com/enc/s/studloco.aspx) | Stored copy, undated; card-game naming sentence verified, no namer given (XB-20261215-26) |
 | S43 | [Joseph Pehrson, home page and concert list](http://users.rcn.com/jpehrson/JosephPehrson.html) | Composer's own page, stored copy, undated; tunings and performance dates verified (XB-20261215-22, -23) |
+| S44 | [Joe Monzo, Blackjack scale: 21-out-of-72-EDO](http://tonalsoft.com/monzo/blackjack/blackjack.htm) (© 2001, updated 2007.02.10) | Stored copy; Erlich credited with the name Blackjack; Canasta not mentioned (XB-20261215-28) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
