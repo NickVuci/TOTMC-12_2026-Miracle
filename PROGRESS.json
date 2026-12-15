@@ -210,6 +210,50 @@
         "research/miracle-chord-counts"
       ],
       "note": "Third research round. Leads, documented findings and a reproduced chord count added; no phase marked complete."
+    },
+    {
+      "date": "2026-12-15",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261215-18",
+        "XB-20261215-19",
+        "XB-20261215-20",
+        "XB-20261215-21",
+        "XB-20261215-22",
+        "XB-20261215-23",
+        "XB-20261215-24",
+        "XB-20261215-25",
+        "XB-20261215-26"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.09"
+      ],
+      "sources_added": [
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S41",
+        "S42",
+        "S43"
+      ],
+      "note": "Open history questions reviewed against primary sources. Answers, narrowed questions and searches recorded; no phase marked complete."
+    },
+    {
+      "date": "2026-12-15",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261215-27",
+        "XB-20261215-28"
+      ],
+      "phases_updated": [
+        "M.01"
+      ],
+      "sources_added": [
+        "S44"
+      ],
+      "note": "Follow-up on open history questions: Secor's joining narrowed to a window; Canasta still unresolved."
     }
   ]
 }
