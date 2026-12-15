@@ -27,6 +27,23 @@ Each item cites its entry in the Xen Research Basket (XB IDs) and carries an evi
 - Whether Pehrson's "Blacklight" and "BlackandJill" use Blackjack, and when they were written (XB-20261214-04).
 - Who wrote the 1996 "Commas" post (XB-20261214-06).
 
+## From the research basket, 2026-12-15
+
+Sources re-read on 2026-12-15. Labels follow the [research standards](../RESEARCH_STANDARDS.md).
+
+- **How "Miracle" got its name, May 2001** (XB-20261215-01; documented). In the Tuning List thread "Hypothesis, and clarification for Monz." ([S17](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22135.html)), Paul Erlich lists "Dave Keenan's 31-tone MIRACLE scale for 11-limit music" on May 4, 2001 (msg 22135). On May 10, Graham Breed asks "is Miracle the temperament or the subset now?" (msg 22378). Erlich answers "I thought it was always the 31-tone subset. Miraculous because it has more 7-limit tetrads than notes" (msg 22379). Breed replies that "the temperament is miraculous in the efficiency with which it approximates 11-limit JI" (msg 22388). So the name first attached to Keenan's 31-note scale and only then to the temperament. This is the earliest use found so far; earlier threads have not been searched (unresolved).
+- **"Quomma"** (XB-20261215-01; documented). On May 10, 2001, Breed proposes "quomma" "for somewhere between a quartertone and a comma" (msg 22363, same thread).
+- **The family name by May 12** (XB-20261215-01; documented). Joe Monzo writes of "the blackjack / miracle / 72-EDO family of tunings" (msg 22560, same thread).
+- **How Secor heard of the rediscovery** (XB-20261215-02; documented). In his [retrospective](https://www.anaphoria.com/SecorMiracle.pdf), p. 10, Secor quotes Margo Schulter's e-mail of 9/25/2001: "people have coined the term "secor" (lowercase) for a generator of around this size". He answered "That has to be a first." The same e-mail cites his paper as Xenharmonikôn 3 (Spring 1975), "A New Look at the Partch Monophonic Fabric", which matches S01. On p. 11 he says Joseph Monzo invited him to join the Tuning List, and the page mentions finishing his article in mid-December. The invitation's exact date is not stated (unresolved).
+- **Two wordings of the acronym** (XB-20261215-02; documented for both, origin unresolved). Secor, p. 11, gives the wording from Monzo's online tuning dictionary: "Multitudes of Integer Ratios Approximated Consistently, Linearly, and Evenly". Graham Breed's undated page [Miracle temperaments](https://www.x31eq.com/miracle.htm) (S18) gives "Multiple Integer Ratios Approximated Consistently, Linearly and Evenly" and says Secor "discovered miracle temperament, but didn't call it that". Which wording came first, and who coined the acronym, are unresolved; Monzo's dictionary entry has not been read.
+- **Secor's own discovery date** (XB-20261215-02 and -03; documented). The retrospective says he found the temperament in 1974 (pp. 5 and 9), "before I learned of the xenharmonic movement in December 1974" (p. 9). The [Xenharmonic Wiki](https://en.xen.wiki/w/Miracle) gives the same year.
+
+### Open questions from the basket, 2026-12-15
+
+- Is there a use of "MIRACLE" on the Tuning List before May 4, 2001 (XB-20261215-01)?
+- What did Monzo's tuning dictionary entry say, and when (XB-20261215-02)?
+- When exactly did Monzo invite Secor to the list (XB-20261215-02)?
+
 ## Research and implementation
 
 Locate Secor’s 1975 paper, 1976 correction and 2006 retrospective; reconstruct the 2001 Tuning List correspondence; establish chronology and attribution; distinguish firsthand testimony from later summaries.

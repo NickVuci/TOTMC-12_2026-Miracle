@@ -20,6 +20,9 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S14 | [Erlich and Pehrson on Blackjack, Tuning List, June 8, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_24536.html) (msgs 24566, 24597) | Archived primary correspondence; Pehrson writing in Blackjack verified (XB-20261214-05) |
 | S15 | [Pehrson, piano and Blackjack electronics, MakeMicroMusic, Feb 28, 2006](https://yahootuninggroupsultimatebackup.github.io/makemicromusic/topicId_12370.html) (msg 12370) | Archived primary correspondence; unnamed work in progress verified (XB-20261214-05) |
 | S16 | ["Commas", Mills list, June 4, 1996](https://robertinventor.com/mills_txt/_3000_onwards/msg____3002.txt) | Content verified; sender shown only as PAULE; Erlich authorship is a hypothesis (XB-20261214-06) |
+| S17 | [Tuning List thread "Hypothesis, and clarification for Monz.", May 4–12, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22135.html) (msgs 22135, 22363, 22378, 22379, 22388, 22560) | Archived primary correspondence; naming of Miracle, "quomma" and the Blackjack/Miracle/72-EDO family verified (XB-20261215-01) |
+| S18 | [Graham Breed, Miracle temperaments](https://www.x31eq.com/miracle.htm) | Undated web page; acronym wording and attribution to Secor verified (XB-20261215-02) |
+| S19 | [Pehrson, Blackand Jill, Seesaw Music Corp #50600520, retail listing](https://www.sheetmusicplus.com/en/product/blackand-jill-22689119.html) | Retail listing verified; score not inspected; no year given (XB-20261215-04) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
@@ -33,3 +36,8 @@ Added from the research basket. The status column above is unchanged; these note
 - **S05** (XB-20261214-01): edition is Xenharmonikôn 18 (Summer 2006), starting p. 159; PDF dated 8/27/04, updated 12/28/15. Table 2 (p. 177) TOP Miracle: period 1200.63 c, generator 116.72 c. Note iii (p. 178) on Pehrson; note xii (p. 179) on Secor's article in the same issue. Read from a stored copy retrieved 2026-12-02.
 - **S06** (XB-20261214-03): title "Optimising JI guitar designs using linear microtemperaments", written 16-Nov-2003, last updated 16-May-2005. No page numbers; cite by section. Table 1 Miracle generators 116.59 c (7-limit), 116.72 c (9 and 11), 116.76 c (13), each as 7/72. Appendix on a Blackjack guitar.
 - **S08** (XB-20261214-04): episode 031, released Feb 26, 2020. Show notes link the Middle Path and the 1996 "Commas" post (S16). Music credits include Pehrson's "Blacklight" and "BlackandJill". Not yet heard; no timestamps.
+
+## Reading notes, 2026-12-15
+
+- **S03** (XB-20261215-02): p. 10 quotes Margo Schulter's e-mail of 9/25/2001 on the coining of "secor" and cites the 1975 paper as Xenharmonikôn 3 (Spring 1975). p. 11 records Monzo's invitation to the Tuning List and the "Multitudes of Integer Ratios..." wording from Monzo's dictionary. pp. 5 and 9 date Secor's discovery to 1974.
+- **S09** (XB-20261215-03): the wiki's Miracle page has no history section and cites no primary source for its history. It dates Secor's discovery to 1974 and names his Xenharmonikôn 18 (2006) article only in an image caption. Its music list is used in M.09 as secondary leads.
