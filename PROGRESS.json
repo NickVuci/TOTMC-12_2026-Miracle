@@ -1,6 +1,6 @@
 {
   "project": "TOTMC-12_2026-Miracle",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "current_phase": "M.01",
   "phases": [
     {
@@ -122,6 +122,26 @@
         "S14",
         "S15",
         "S16"
+      ],
+      "note": "Leads and documented findings added; no phase marked complete."
+    },
+    {
+      "date": "2026-12-15",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261215-01",
+        "XB-20261215-02",
+        "XB-20261215-03",
+        "XB-20261215-04"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.09"
+      ],
+      "sources_added": [
+        "S17",
+        "S18",
+        "S19"
       ],
       "note": "Leads and documented findings added; no phase marked complete."
     }
