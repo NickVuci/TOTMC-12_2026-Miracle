@@ -40,6 +40,13 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S34 | [Xenharmonic Wiki user page: Marvel and Miracle Lumatone mappings](https://en.xen.wiki/w/User:Lucius_Chiaraviglio/Keyboard_Layout_Lab/Marvel_and_Miracle_Lumatone_mappings) | User page, secondary; mappings described, not tested (XB-20261215-15) |
 | S35 | [Miracle temperaments, lumma.org/tuning/gws/](http://lumma.org/tuning/gws/miracle.htm) | Undated web page, no author named; tunings and audio links verified (XB-20261215-17) |
 | S36 | [Scale library: Tuning List topic "More on miracles", September 18, 2001](https://scale-library.pages.dev/source/mailing-lists/tuning/28290/) | Scale collection; two scales attributed to Gene Ward Smith verified (XB-20261215-17) |
+| S37 | [Secor and Keenan, The Gift of the Gods, Episode One](https://sagittal.org/gift/Episode1.htm) (© 2004, 2007) | Narrative history by participants; acronym wording and quotation of Monzo's dictionary verified (XB-20261215-19 to -21) |
+| S38 | [Graham Breed, catalogue of temperaments, x31eq.com](https://x31eq.com/catalog.htm) | Undated web page; "Multiple ... or some such" wording verified (XB-20261215-19) |
+| S39 | [Tuning List topics "*BT* Notation - Part 1" and "Part 2", January 2002](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_32971.html) (msgs 32971, 33306, 33509; Part 2 at [topic 33306](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_33306.html)) | Archived primary correspondence; earliest Secor posts found (XB-20261215-21) |
+| S40 | [Tuning List topic "[MMM] Re: 29-HTT Improvisation", 2004](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_53712.html) (msgs 53790, 53825) | Archived primary correspondence; XH18 papers still being sent in mid-2004 (XB-20261215-25) |
+| S41 | [Mills list topic, August 13, 1996](https://yahootuninggroupsultimatebackup.github.io/mills-tuning-list/topicId_741.html) | Archived primary correspondence; "-Paul E." signature from the PAULE address verified (XB-20261215-24) |
+| S42 | [Monzo, Tonalsoft Encyclopedia, "StudLoco"](http://www.tonalsoft.com/enc/s/studloco.aspx) | Stored copy, undated; card-game naming sentence verified, no namer given (XB-20261215-26) |
+| S43 | [Joseph Pehrson, home page and concert list](http://users.rcn.com/jpehrson/JosephPehrson.html) | Composer's own page, stored copy, undated; tunings and performance dates verified (XB-20261215-22, -23) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
@@ -63,3 +70,9 @@ Added from the research basket. The status column above is unchanged; these note
 
 - **S10** (XB-20261215-16): revision 200380, edited June 22, 2025. Covers 11-limit Miracle with the secor (16/15 ~ 15/14) as generator. Lists 63 triads, 111 tetrads, 73 pentads and 14 hexads, ordered by complexity, each with a JI transversal and type (otonal, utonal, ambitonal or essentially tempered). The main Miracle page's Chords section is empty.
 - **S17** (XB-20261215-12): msg 22818 (Monzo, May 14, 2001) is the earliest "canasta" found so far.
+
+## Reading notes, 2026-12-15 (open questions)
+
+- **S28** (XB-20261215-18): msg 21798, Keenan, April 28, 2001, holds the earliest "miracle" found, about a 19-note periodicity block.
+- **S16** (XB-20261215-24): read again with S41; the post itself remains unsigned.
+- Not reachable from this research pass: Tonalsoft's miracle, canasta and blackjack entries, and archived copies of them.
