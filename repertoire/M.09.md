@@ -27,6 +27,11 @@ These are leads, not verified catalogue entries. Tunings, dates and recordings r
 - **The 31-of-72 scale was a "source set" for proposals made for Pehrson** (XB-20261215-05; documented). Erlich, April 30, 2001 ([S20](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_21894.html)). This places Blackjack's origin in a search for material for Pehrson, a month before the May 22 exchange (S12).
 - **SoundClick upload order** (XB-20261215-10; subjective observation). The SoundClick IDs on the [wiki's](https://en.xen.wiki/w/Miracle) links rise in this order: *Blackjack*, *Blacklight*, *Black and Jill* (soprano), *Inner Voices*, *microproj*, *Transpian*, *Black and Jill* (udderbot). If IDs rise with upload time, *Transpian* (wiki: 2006) went up after *microproj* (wiki: 2007). Upload order is not composition order, so the dates stay unresolved.
 
+## Catalogue leads from the research basket, 2026-12-15 (third round)
+
+- **Monthly Tunings rounds** (XB-20261215-14; documented as the wiki lists them). The Xenharmonic Alliance's Monthly Tunings group took Miracle in April and May 2020, Canasta in October and November 2021 and Blackjack in October 2022 ([S32](https://en.xen.wiki/w/Monthly_Tunings)). Herman Miller's *Realm of Possibility* (2021) is listed as a Canasta-round entry; no entries are listed for the other two rounds. The group's own posts have not been read.
+- **Gene Ward Smith's early Miracle audio** (XB-20261215-17; hypothesis for author and date). A "Miracle temperaments" page under lumma.org/tuning/gws/ ([S35](http://lumma.org/tuning/gws/miracle.htm)), with no author named, links *Rachmaninoff plays Blackjack* and *Stained Glass* from a folder named christmas2002. If that folder dates the files, *Rachmaninoff plays Blackjack* predates the wiki's 2010 archive date.
+
 ## Research and implementation
 
 Build verified catalogue of Miracle music; listen and analyze tuning, scales, harmony, melody, rhythm, form and timbre. Clearly identify unavailable scores and uncertain observations.

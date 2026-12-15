@@ -31,6 +31,15 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S25 | [Tuning List thread "A new era in JI guitar design!", August 5–12, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_26703.html) (msgs 26749, 26846, 26850) | Archived primary correspondence; verified (XB-20261215-08) |
 | S26 | [Daniel Wolf, "Xenharmonikon 18", Renewable Music, November 19, 2006](https://renewablemusic.blogspot.com/2006/11/xenharmonikon-18.html) | Blog post; release of the final issue verified (XB-20261215-09) |
 | S27 | [Frog Peak, A Companion to Slug 14, October 2007](https://frogpeak.org/newsletters/cts_14.html) | Publisher newsletter; release and end of the journal verified (XB-20261215-09) |
+| S28 | [Tuning List thread "a problem with 72-tET (??)", from April 26, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_21636.html) (msg 21805, Keenan, April 29) | Archived primary correspondence; 19- and 31-note sets verified (XB-20261215-11) |
+| S29 | [tuning-math messages 275–299, June 21–22, 2001](https://robertinventor.com/tuning-math/s___1/msg__275-_299.html) (msg 294, Erlich) | Archived primary correspondence; "canasta scale" verified (XB-20261215-12) |
+| S30 | [Xenharmonic Wiki: Xenharmonikon](https://en.xen.wiki/w/Xenharmonikon) | Wiki page; "17 editions" wording verified (XB-20261215-13) |
+| S31 | [Xenharmonikôn journal site](https://xh.xentonic.org) and [errata](https://xh.xentonic.org/errata.html) | Web pages last updated 2010; issue 17 as latest verified (XB-20261215-13) |
+| S32 | [Xenharmonic Wiki: Monthly Tunings](https://en.xen.wiki/w/Monthly_Tunings) | Wiki list (stored copy of 2026-10-18); Miracle, Canasta, Blackjack rounds verified; group posts not read (XB-20261215-14) |
+| S33 | [Xenharmonic Wiki: Lumatone mapping for 72edo](https://en.xen.wiki/w/Lumatone_mapping_for_72edo) | Wiki page; mappings described, not tested (XB-20261215-15) |
+| S34 | [Xenharmonic Wiki user page: Marvel and Miracle Lumatone mappings](https://en.xen.wiki/w/User:Lucius_Chiaraviglio/Keyboard_Layout_Lab/Marvel_and_Miracle_Lumatone_mappings) | User page, secondary; mappings described, not tested (XB-20261215-15) |
+| S35 | [Miracle temperaments, lumma.org/tuning/gws/](http://lumma.org/tuning/gws/miracle.htm) | Undated web page, no author named; tunings and audio links verified (XB-20261215-17) |
+| S36 | [Scale library: Tuning List topic "More on miracles", September 18, 2001](https://scale-library.pages.dev/source/mailing-lists/tuning/28290/) | Scale collection; two scales attributed to Gene Ward Smith verified (XB-20261215-17) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
@@ -49,3 +58,8 @@ Added from the research basket. The status column above is unchanged; these note
 
 - **S03** (XB-20261215-02): p. 10 quotes Margo Schulter's e-mail of 9/25/2001 on the coining of "secor" and cites the 1975 paper as Xenharmonikôn 3 (Spring 1975). p. 11 records Monzo's invitation to the Tuning List and the "Multitudes of Integer Ratios..." wording from Monzo's dictionary. pp. 5 and 9 date Secor's discovery to 1974.
 - **S09** (XB-20261215-03): the wiki's Miracle page has no history section and cites no primary source for its history. It dates Secor's discovery to 1974 and names his Xenharmonikôn 18 (2006) article only in an image caption. Its music list is used in M.09 as secondary leads.
+
+## Reading notes, 2026-12-15 (third round)
+
+- **S10** (XB-20261215-16): revision 200380, edited June 22, 2025. Covers 11-limit Miracle with the secor (16/15 ~ 15/14) as generator. Lists 63 triads, 111 tetrads, 73 pentads and 14 hexads, ordered by complexity, each with a JI transversal and type (otonal, utonal, ambitonal or essentially tempered). The main Miracle page's Chords section is empty.
+- **S17** (XB-20261215-12): msg 22818 (Monzo, May 14, 2001) is the earliest "canasta" found so far.

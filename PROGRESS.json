@@ -174,6 +174,42 @@
         "S27"
       ],
       "note": "Second research round. Leads and documented findings added; no phase marked complete."
+    },
+    {
+      "date": "2026-12-15",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261215-11",
+        "XB-20261215-12",
+        "XB-20261215-13",
+        "XB-20261215-14",
+        "XB-20261215-15",
+        "XB-20261215-16",
+        "XB-20261215-17"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.04",
+        "M.06",
+        "M.09",
+        "M.11",
+        "M.16"
+      ],
+      "sources_added": [
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36"
+      ],
+      "studies_added": [
+        "research/miracle-chord-counts"
+      ],
+      "note": "Third research round. Leads, documented findings and a reproduced chord count added; no phase marked complete."
     }
   ]
 }
