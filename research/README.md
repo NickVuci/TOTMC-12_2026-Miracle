@@ -6,3 +6,4 @@ Studies that cross the project's roadmap phases live here. Keep each study in it
 |---|---|---|
 | [Blackjack: from 21 notes to 19](blackjack-19/README.md) | Tuning List history, scale selection, harmonic theory, and listening practice | [M.01 History](../history/M.01.md), [M.05 Scale discovery](../scales/M.05.md), [M.09 Repertoire](../repertoire/M.09.md) |
 | [Miracle chord counts and Keenan's 2001 sets](miracle-chord-counts/README.md) | Harmonic theory, scale theory, and Tuning List history | [M.01 History](../history/M.01.md), [M.04 Scales](../scales/M.04.md), [M.06 Harmonic vocabulary](../harmony/M.06.md) |
+| [Miracle tunings: TOP and pure-octave minimax](miracle-tunings/README.md) | Tuning mathematics and history | [M.03 Tuning optimization](../mathematics/M.03.md), [M.01 History](../history/M.01.md) |

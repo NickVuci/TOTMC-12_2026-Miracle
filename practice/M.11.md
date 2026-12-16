@@ -15,6 +15,10 @@ Keenan's [guitar paper](https://dkeenan.com/Music/MicroGuitar.pdf), appendix "a 
 
 - **Miracle on the Lumatone, 2025** (XB-20261215-15; documented as the wiki gives it, untested). The wiki's [Lumatone mapping for 72edo](https://en.xen.wiki/w/Lumatone_mapping_for_72edo) (S33) has a Miracle mapping, a Semimiracle variant and a Harry + Marvolo + Miracle mapping from Bryan Deister (2025). A user page collecting Deister's mappings ([S34](https://en.xen.wiki/w/User:Lucius_Chiaraviglio/Keyboard_Layout_Lab/Marvel_and_Miracle_Lumatone_mappings)) adds 41edo Miracle on 8L 3s (three level octaves, every note at least twice) and 83edo Miracle + Ripple on 10L 1s. Step sizes for the 72edo Miracle mapping were not in the text read. Candidates to compare with Secor's decimal keyboard and Keenan's 2001 keyboard mapping.
 
+## Lead from the research basket, 2026-12-16
+
+- **Keyboard width as a threshold** (XB-20261216-02; documented). Bannerman, Emington and Venkatesh (S45), Section 5.1: "Secor's keyboard width of 22 keys appears to be an important threshold for harmonic deviation." Their Table 5 also solves wider layouts, for example 7 × 40 (generator 193.823 c, deviation 1.586 c) and 4 × 98 (38.593 c, 0.384 c). These are optima for their keyboard model, not Miracle tunings.
+
 ## Research and implementation
 
 Reconstruct Secor’s decimal keyboard; compare hexagonal and linear layouts; evaluate fingering, accessibility and chord shapes; use existing tools before building new ones.

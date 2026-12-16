@@ -75,6 +75,10 @@ Each open question above, re-checked against primary sources where they could be
 - **Pehrson's pieces: tuning and dates.** Answered in [M.09](../repertoire/M.09.md) from Pehrson's own concert list (XB-20261215-22 and -23).
 - **Now and Xen 031** remains unheard; listening is outside what this research pass could do (unresolved).
 
+## From the research basket, 2026-12-16
+
+- **An academic re-reading of Secor's keyboard problem** (XB-20261216-02; documented). "Optimal Tuning of Two-Dimensional Keyboards" by Aricca Bannerman, James Emington and Anil Venkatesh ([arXiv 1711.05260](https://arxiv.org/abs/1711.05260), S45; submitted November 14, 2017, one version, no journal listed) treats Secor's problem as a linear program. Section 5.2 calls Secor's temperament "arguably the first miracle temperament" and proposes "that the term "miracle temperament" be applied more broadly" to optima with the properties they define. They cite Secor's 1975 paper and "The Miracle Temperament And Decimal Keyboard" in Xenharmonikôn 18 (2006), spelling the journal "Xenharmonicon". The paper does not mention Blackjack, Erlich, Keenan or the Tuning List.
+
 ## Research and implementation
 
 Locate Secor’s 1975 paper, 1976 correction and 2006 retrospective; reconstruct the 2001 Tuning List correspondence; establish chronology and attribution; distinguish firsthand testimony from later summaries.

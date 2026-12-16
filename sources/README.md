@@ -48,6 +48,8 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S42 | [Monzo, Tonalsoft Encyclopedia, "StudLoco"](http://www.tonalsoft.com/enc/s/studloco.aspx) | Stored copy, undated; card-game naming sentence verified, no namer given (XB-20261215-26) |
 | S43 | [Joseph Pehrson, home page and concert list](http://users.rcn.com/jpehrson/JosephPehrson.html) | Composer's own page, stored copy, undated; tunings and performance dates verified (XB-20261215-22, -23) |
 | S44 | [Joe Monzo, Blackjack scale: 21-out-of-72-EDO](http://tonalsoft.com/monzo/blackjack/blackjack.htm) (© 2001, updated 2007.02.10) | Stored copy; Erlich credited with the name Blackjack; Canasta not mentioned (XB-20261215-28) |
+| S45 | [Bannerman, Emington and Venkatesh, Optimal Tuning of Two-Dimensional Keyboards, arXiv 1711.05260 (2017)](https://arxiv.org/abs/1711.05260) | Preprint, one version, no journal listed; abstract, Sections 5.1 and 5.2, Table 5 and references verified (XB-20261216-02) |
+| S46 | [JimK, "72edo", Interdependent Science, November 6, 2025](https://interdependentscience.blogspot.com/2025/11/72edo.html) | Blog post verified; recording not heard (XB-20261216-03) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 

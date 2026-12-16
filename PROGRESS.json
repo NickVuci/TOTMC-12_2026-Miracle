@@ -1,6 +1,6 @@
 {
   "project": "TOTMC-12_2026-Miracle",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "current_phase": "M.01",
   "phases": [
     {
@@ -254,6 +254,31 @@
         "S44"
       ],
       "note": "Follow-up on open history questions: Secor's joining narrowed to a window; Canasta still unresolved."
+    },
+    {
+      "date": "2026-12-16",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261216-01",
+        "XB-20261216-02",
+        "XB-20261216-03"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.03",
+        "M.04",
+        "M.09",
+        "M.11",
+        "M.16"
+      ],
+      "sources_added": [
+        "S45",
+        "S46"
+      ],
+      "studies_added": [
+        "research/miracle-tunings"
+      ],
+      "note": "Printed Miracle tunings reproduced; 2017 keyboard paper and a 2025 Blackjack piece recorded; no phase marked complete."
     }
   ]
 }
