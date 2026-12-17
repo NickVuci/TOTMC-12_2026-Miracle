@@ -261,7 +261,11 @@ for label, g in (("3\\31", 1200 * 3 / 31), ("7\\72", 1200 * 7 / 72), ("116.70", 
     for n in (10, 11, 21, 31, 41):
         ps = chain(n, g, -(n // 2))
         st = sorted({round(s, 6) for s in steps(ps)})
-        if st[0] < 1e-6 or len(st) == 1:
+        distinct = len({round(p, 6) % 1200 for p in ps})
+        if distinct < n:
+            row.append(f"{n}: collapsed to {distinct} distinct pitches")
+            continue
+        if len(st) == 1:
             row.append(f"{n}: equal")
             continue
         cs = "CS" if ambiguous(ps) == 0 else f"not CS ({ambiguous(ps)})"
