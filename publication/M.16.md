@@ -17,6 +17,14 @@ Status: planned
 - **Bulletin angle: mathematicians revisit Secor** (XB-20261216-02). A 2017 arXiv paper re-solves his 22-key keyboard and calls his tuning "arguably the first miracle temperament" (S45).
 - **Bulletin angle: a Blackjack chain used in 2025** (XB-20261216-03). A November 6, 2025 blog post gives a 72edo piece on a 21-note chain of 7\72 generators (S46).
 
+## Leads from the research basket, 2026-12-16 (second round)
+
+- **Bulletin angle: a name chosen by sound** (XB-20261216-09). Graham Breed wrote "(Canasta?)" on May 3, 2001 because it "seemed right from looking at the lattice" and for "the sound of the word"; Kees van Prooijen then noted that canasta means "basket" in Spanish. See [M.01](../history/M.01.md).
+- **Bulletin angle: "That acronym is a meta-miracle"** (XB-20261216-10). Keenan's line of May 14, 2001, with three dated wordings of MIRACLE.
+- **Bulletin angle: the Leif Ericsson line** (XB-20261216-08). Secor's self-introduction of January 8, 2002 calls him "the Leif Ericsson of a New World of tuning".
+- **Bulletin angle: Fokker had the 31 notes in 1969** (XB-20261216-11, -12). Fokker's 31-note block is Canasta exactly; the 2001 list found the temperament inside it.
+- **Bulletin angle: chords that exist only because of commas** (XB-20261216-07). The rastmic hexad, a stack of five neutral thirds, fits in 16 chain notes.
+
 ## Research and implementation
 
 Prepare accessible blue/black/gold feature and formal burgundy/white/gold research supplement; cite primary sources and relevant peer-reviewed theory; publish corrected data, musical examples and limitations.
