@@ -1,6 +1,6 @@
 {
   "project": "TOTMC-12_2026-Miracle",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "current_phase": "M.01",
   "phases": [
     {
@@ -12,19 +12,19 @@
     {
       "id": "M.02",
       "title": "Mathematical reconstruction",
-      "status": "planned",
+      "status": "in_progress",
       "path": "mathematics/M.02.md"
     },
     {
       "id": "M.03",
       "title": "Tuning optimization",
-      "status": "planned",
+      "status": "in_progress",
       "path": "mathematics/M.03.md"
     },
     {
       "id": "M.04",
       "title": "MOS scale theory",
-      "status": "planned",
+      "status": "in_progress",
       "path": "scales/M.04.md"
     },
     {
@@ -36,7 +36,7 @@
     {
       "id": "M.06",
       "title": "Harmonic vocabulary",
-      "status": "planned",
+      "status": "in_progress",
       "path": "harmony/M.06.md"
     },
     {
@@ -279,6 +279,66 @@
         "research/miracle-tunings"
       ],
       "note": "Printed Miracle tunings reproduced; 2017 keyboard paper and a 2025 Blackjack piece recorded; no phase marked complete."
+    },
+    {
+      "date": "2026-12-16",
+      "basket": "Xen Research Basket",
+      "entries": [
+        "XB-20261216-04",
+        "XB-20261216-05",
+        "XB-20261216-06",
+        "XB-20261216-07",
+        "XB-20261216-08",
+        "XB-20261216-09",
+        "XB-20261216-10",
+        "XB-20261216-11",
+        "XB-20261216-12",
+        "XB-20261216-13",
+        "XB-20261216-14",
+        "XB-20261216-15",
+        "XB-20261216-16",
+        "XB-20261216-17",
+        "XB-20261216-18",
+        "XB-20261216-19",
+        "XB-20261216-20",
+        "XB-20261216-21",
+        "XB-20261216-22",
+        "XB-20261216-23"
+      ],
+      "phases_updated": [
+        "M.01",
+        "M.02",
+        "M.03",
+        "M.04",
+        "M.05",
+        "M.06",
+        "M.09",
+        "M.16"
+      ],
+      "sources_added": [
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S53",
+        "S54",
+        "S55",
+        "S56",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S64"
+      ],
+      "studies_added": [
+        "research/miracle-structure"
+      ],
+      "note": "Second round: Breed named Canasta on May 3, 2001; acronym wordings dated; Secor's self-introduction found; M.02 structure and M.03 objectives reproduced; corrections made to five entries; no phase marked complete."
     }
   ]
 }

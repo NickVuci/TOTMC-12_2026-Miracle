@@ -25,7 +25,7 @@ Run `python3 count_chords.py` in this directory.
 
 ## Limitations
 
-These counts use one mapping and count only chords whose notes all sit in the scale. They do not count other voicings, essentially tempered chords or chords that need the 13-limit. The [wiki's chord catalogue](https://en.xen.wiki/w/Miracle/Chords) is the baseline for those and has not been checked here.
+These counts use one mapping and count only chords whose notes all sit in the scale. They do not count other voicings, essentially tempered chords or chords that need the 13-limit. The [wiki's chord catalogue](https://en.xen.wiki/w/Miracle/Chords) is the baseline for those and has not been checked here. Update 2026-12-16: the catalogue's counts, including essentially tempered chords, are reproduced in the [Miracle structure study](../miracle-structure/README.md).
 
 ## Sources
 

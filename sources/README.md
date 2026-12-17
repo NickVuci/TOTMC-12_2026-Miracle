@@ -50,6 +50,24 @@ Initial leads from the planning conversation; verify bibliographic details, acce
 | S44 | [Joe Monzo, Blackjack scale: 21-out-of-72-EDO](http://tonalsoft.com/monzo/blackjack/blackjack.htm) (© 2001, updated 2007.02.10) | Stored copy; Erlich credited with the name Blackjack; Canasta not mentioned (XB-20261215-28) |
 | S45 | [Bannerman, Emington and Venkatesh, Optimal Tuning of Two-Dimensional Keyboards, arXiv 1711.05260 (2017)](https://arxiv.org/abs/1711.05260) | Preprint, one version, no journal listed; abstract, Sections 5.1 and 5.2, Table 5 and references verified (XB-20261216-02) |
 | S46 | [JimK, "72edo", Interdependent Science, November 6, 2025](https://interdependentscience.blogspot.com/2025/11/72edo.html) | Blog post verified; recording not heard (XB-20261216-03) |
+| S47 | [Tuning List thread "Decimal lattices", May 3–7, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22064.html) (msg 22064, Breed) | Archived primary correspondence; "Here's the 31 note (Canasta?) scale" verified (XB-20261216-09) |
+| S48 | [Tuning List thread "definition of "maximal evenness"; Dictionary updates", May 12–13, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22607.html) (msgs 22613, 22637, 22643) | Archived primary correspondence; Keenan's proposal and Breed's account of the name verified (XB-20261216-09) |
+| S49 | [Tuning List thread "Canasta", May 13–14, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22709.html) (msgs 22709, 22732, 22746, 22786, 22800) | Archived primary correspondence; naming exchange and Keenan's "Many ..." acronym verified (XB-20261216-09, -10) |
+| S50 | [Tuning List thread "miracle music", May 15, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22853.html) (msgs 22899, 22916) | Archived primary correspondence; Keenan's and Monzo's acronym wordings verified (XB-20261216-10) |
+| S51 | [Tuning List thread "Multiplicity of lists", May 20, 2001](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_22765.html) (msg 23357, Monzo) | Archived primary correspondence; Monzo's summary verified (XB-20261216-10) |
+| S52 | [Tuning List thread "*BT* What is a Secor?", January 8–15, 2002](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_32446.html) (msgs 32446, 32520, 32782) | Archived primary correspondence; Secor's self-introduction, his correction and Keenan's reply verified (XB-20261216-08) |
+| S53 | [Tuning List thread "Meta-version of Miracle temperament", February 2010](https://yahootuninggroupsultimatebackup.github.io/tuning/topicId_85954.html) (msgs 85954, 86012, 86029, 86234) | Archived primary correspondence; Dudon's generator and Shur scale verified; end of the page not read (XB-20261216-23) |
+| S54 | [Xenharmonic Wiki: Miracle extensions](https://en.xen.wiki/w/Miracle_extensions) | Wiki page; Manna, Benediction, Miraculous, Revelation and semimiracle statements and values verified (XB-20261216-04, -13, -14) |
+| S55 | [Xenharmonic Wiki: Ampersand comma](https://en.xen.wiki/w/Ampersand_comma) | Wiki page; ratio, size and "5-limit version of miracle" verified (XB-20261216-16) |
+| S56 | [Xenharmonic Wiki: Slendric](https://en.xen.wiki/w/Slendric) | Wiki page; Miracle listed as a weak extension verified (XB-20261216-16) |
+| S57 | [Xenharmonic Wiki: KE](https://en.xen.wiki/w/KE) | Wiki page; CTE (k = 0) and CWE (k = 1) definitions verified (XB-20261216-17) |
+| S58 | [Xenharmonic Wiki: 4375/4374](https://en.xen.wiki/w/4375/4374) | Wiki page; name "ragisma" and its attribution to Erv Wilson verified as the wiki states it (XB-20261216-18) |
+| S59 | [Xenharmonic Wiki: 10L 11s](https://en.xen.wiki/w/10L_11s) | Wiki page; generator range, propriety statement and brightest and darkest modes verified (XB-20261216-20, -21) |
+| S60 | Xenharmonic Wiki: [3L 4s](https://en.xen.wiki/w/3L_4s) and [7L 3s](https://en.xen.wiki/w/7L_3s) | Wiki pages; names mosh and dicoid verified (XB-20261216-22) |
+| S61 | [Xenharmonic Wiki: Miracle 10 MODMOS](https://en.xen.wiki/w/Miracle_10_MODMOS) | Unsigned wiki page, last edited September 28, 2025, no sources; contents verified (XB-20261216-23) |
+| S62 | [Graham Breed, Lattices with Decimal Notation](https://www.x31eq.com/decimal_lattice.htm) | Undated web page; Blackjack, Canasta and Stud Loco lattices and "Multiplicity of ..." wording verified (XB-20261216-22) |
+| S63 | Scala archive, fokker-m.scl, read from a [source copy](https://docs.rs/crate/serde_scala/latest/source/scl/fokker-m.scl) | Data file; description line and 31 ratios verified (XB-20261216-11, -12) |
+| S64 | [Wikipedia: Fokker periodicity block](https://en.wikipedia.org/wiki/Fokker_periodicity_block) | Encyclopedia article; citation of Fokker 1969, Proc. KNAW B72 (3), verified; the paper itself not opened (XB-20261216-12) |
 
 Additional literature leads: Carey and Clampitt, Aspects of Well-Formed Scales; William Sethares on tuning and timbre; Dmitri Tymoczko on voice leading. Verify full bibliographic records before citing.
 
@@ -72,10 +90,20 @@ Added from the research basket. The status column above is unchanged; these note
 ## Reading notes, 2026-12-15 (third round)
 
 - **S10** (XB-20261215-16): revision 200380, edited June 22, 2025. Covers 11-limit Miracle with the secor (16/15 ~ 15/14) as generator. Lists 63 triads, 111 tetrads, 73 pentads and 14 hexads, ordered by complexity, each with a JI transversal and type (otonal, utonal, ambitonal or essentially tempered). The main Miracle page's Chords section is empty.
-- **S17** (XB-20261215-12): msg 22818 (Monzo, May 14, 2001) is the earliest "canasta" found so far.
+- **S17** (XB-20261215-12): msg 22818 (Monzo, May 14, 2001) is the earliest "canasta" found so far. Superseded 2026-12-16: Breed's msg 22064 of May 3, 2001 (S47) is earlier (XB-20261216-09).
 
 ## Reading notes, 2026-12-15 (open questions)
 
 - **S28** (XB-20261215-18): msg 21798, Keenan, April 28, 2001, holds the earliest "miracle" found, about a 19-note periodicity block.
 - **S16** (XB-20261215-24): read again with S41; the post itself remains unsigned.
 - Not reachable from this research pass: Tonalsoft's miracle, canasta and blackjack entries, and archived copies of them.
+
+## Reading notes, 2026-12-16 (second round)
+
+- **S06** (XB-20261216-04): Table 1's 13-limit row reads "1 oct 116.76 c 45 3.7 c miracle [6 -7 -2 15 38] 7/72", so Keenan maps 13 to 38 generators, the Manna extension.
+- **S09** (XB-20261216-05, -15, -17, -19): the Miracle page lists the comma bases 225/224, 1029/1024 (7-limit) and 225/224, 243/242, 385/384 (11-limit), the norm-based tuning tables (CTE 116.711 c and CWE 116.647 c for the 11-limit as read; no TE or POTE figures were seen in the copy fetched), the tuning spectrum and the Realm of Possibility line. It does not mention 3025/3024.
+- **S10** (XB-20261216-07): the counts in S10 were reproduced; see the [Miracle structure study](../research/miracle-structure/README.md). Only the triad total is stated as a number; the other totals are row counts.
+- **S17** (XB-20261216-11, -22): msg 22315 (Keenan, May 8, 2001) gives his account of the discovery; msg 22340 (Erlich, May 9) calls it "one of the most wonderful collaborative developments of this list"; msg 22348 (Keenan, May 9) quotes fokker-m.scl; msg 22363 (Breed, May 10) gives the anti-Dorian and the 10-note neutral-third MOS. The earliest "canasta" is now S47, May 3, 2001, not msg 22818.
+- **S32** (XB-20261216-19): Realm of Possibility is listed under October and November 2021, tuning Canasta.
+- Searched and not found: the Xenharmonic Wiki's Herman Miller page does not mention the piece or Miracle; "1200.53" appears only on the Miracle page.
+- Not reached: the 72edo wiki page's comma list, the wiki's 31L 10s page, Herman Miller's SoundCloud page, Fokker's 1969 paper and the Lumma post Keenan describes.
